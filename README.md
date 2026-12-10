@@ -110,11 +110,6 @@ A Full Stack Web Development Project built using modern web technologies.
 - 👨‍💻 Developer: Sachin Varma
 
 ---
-## 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=SachinDevloper-ui&theme=darkhub&no-frame=true&margin-w=10" />
-</p>
 
 ## 👀 Profile Visitors
 
