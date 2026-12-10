@@ -61,13 +61,6 @@ A web development project built to improve my practical development skills.
 
 ---
 
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SachinDevloper-ui&show_icons=true&theme=default" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SachinDevloper-ui&layout=compact&theme=default" width="48%" />
-</p>
-
 ---
 
 ## 🌐 Connect With Me
