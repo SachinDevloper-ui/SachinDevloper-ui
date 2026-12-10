@@ -121,3 +121,9 @@ A Full Stack Web Development Project built using modern web technologies.
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=SachinDevloper-ui&label=Profile%20Views&color=blueviolet&style=for-the-badge" />
 </p>
+
+## 💫 About Me
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Sachin+Varma;Computer+Science+Student;Full+Stack+Developer;Always+Learning+New+Things" />
+</p>
