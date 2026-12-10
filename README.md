@@ -82,20 +82,20 @@ A web development project built to improve my practical development skills.
 
 ---
 
-## 🤝 Connect With Me
+## 🌐 Connect With Me
 
 <p align="center">
   <a href="https://github.com/SachinDevloper-ui">
-    <img src="https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github" />
+    <img src="https://img.shields.io/badge/GitHub-Visit_My_Profile-black?style=for-the-badge&logo=github" />
+  </a>
+  <a href="https://www.linkedin.com/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
   </a>
 </p>
 
----
+<p align="center">
+  ### ⭐ Thanks for visiting my profile!
 
-<div align="center">
+*Keep Learning | Keep Building | Keep Growing 🚀*
 
-### ⭐ Thanks for visiting my profile!
-
-**Keep Learning | Keep Building | Keep Growing 🚀**
-
-</div>
+</p>
