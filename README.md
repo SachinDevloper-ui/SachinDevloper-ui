@@ -99,3 +99,14 @@ A web development project built to improve my practical development skills.
 *Keep Learning | Keep Building | Keep Growing 🚀*
 
 </p>
+
+## 🚀 Featured Projects
+
+### 💻 Zentora
+A Full Stack Web Development Project built using modern web technologies.
+
+- 🛠️ Tech Stack: HTML, CSS, JavaScript, Node.js, MongoDB
+- 📂 Repository: [View Zentora on GitHub](https://github.com/SachinDevloper-ui/Zentora)
+- 👨‍💻 Developer: Sachin Varma
+
+---
