@@ -52,6 +52,23 @@ I am a Computer Science Engineering Diploma Student passionate about building we
 
 ### 🚀 Zentora
 
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=SachinDeveloper-ui&show_icons=true&theme=default" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SachinDeveloper-ui&layout=compact&theme=default" width="48%" />
+</p>
+
+## 🔥 Contribution Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=SachinDeveloper-ui&theme=default" />
+</p>
+
+---
+
 A web development project built to improve my practical development skills.
 
 ---
