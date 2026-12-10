@@ -54,7 +54,11 @@ I am a Computer Science Engineering Diploma Student passionate about building we
 
 ---
 
+## 📊 My GitHub Stats
 
+<p align="center">
+  <img src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=SachinDevloper-ui&show_icons=true&theme=tokyonight&hide_border=true" width="500"/>
+</p>
 
 ## 🔥 Contribution Streak
 
